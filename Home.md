@@ -30,3 +30,9 @@ s3 <- system.file("RDS_data","S3_st.3.RDS", package = "MetaMultiSKAT",mustWork =
 
 study.list <- MetaMultiSKAT:::read.Meta.Files(c(s1,s2,s3))
 ```
+Subsequently the standard MetaMultiSKAT tests can be done as follows
+```
+Meta.Het(study.list,verbose = F,resample = 100)$p.value
+Meta.Hom(study.list,verbose = F,resample = 100)$p.value
+Meta.Com(study.list,verbose = F,resample = 100)$p.value
+```
